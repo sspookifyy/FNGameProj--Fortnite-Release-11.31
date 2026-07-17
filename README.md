@@ -24,7 +24,8 @@ Now launch the Project by launching the *FortniteGame.uproject*
 - Added missing GameplayAbility Montage Info settings
 - Added missing AnimNotifies required for reconstructing pickaxe animations
 - Added missing AnimSet data asset class as well as the setting for it in FortWeapon bluprint
-- Added a few referenced materials such as the hair shader and glass with diffuse 
+- Added a few referenced materials such as the hair shader and glass with diffuse
+- Added level fixes (credits to tezzy)
 
 #### Notes
 
@@ -36,4 +37,5 @@ Still a lot of classes missing or unfinished but I cba to do or finish all of th
 - [FuckRio](https://github.com/vexxwyd/FNGameProj4.24-FuckRio) - Original UProj
 - [Clixxzydev](https://github.com/Clixxzydev/FN-GameProj-11.31) - Additions
 - [sspookifyy](https://github.com/sspookifyy) - Code fixes and additions
+- [tezzybtw](https://github.com/tezzybtw) - Code fixes and additions
 - [AmbientFN Devs](https://discord.gg/YGEgGPbGNw) - Moral Support :3
