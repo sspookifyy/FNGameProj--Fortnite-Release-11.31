@@ -191,7 +191,7 @@ void UPropertySerializer::DeserializePropertyValueInner(UProperty* Property, con
 		}
 	}
 	else if (Property->IsA<UMulticastDelegateProperty>()) {
-	} else if (Property->IsA<UDelegateProperty>()) {
+	} else if (Property->IsA<FDelegateProperty>()) {
 	} else if (const UInterfaceProperty* InterfaceProperty = CastField<const UInterfaceProperty>(Property)) {
 		// UObject is enough to re-create value, since we known property on deserialization
 		FScriptInterface* Interface = static_cast<FScriptInterface*>(Value);
@@ -398,7 +398,7 @@ TSharedRef<FJsonValue> UPropertySerializer::SerializePropertyValueInner(UPropert
 		return MakeShareable(new FJsonValueString(TEXT("##NOT SERIALIZED##")));
 	}
 
-	if (Property->IsA<UDelegateProperty>()) {
+	if (Property->IsA<FDelegateProperty>()) {
 		return MakeShareable(new FJsonValueString(TEXT("##NOT SERIALIZED##")));
 	}
 
