@@ -32,6 +32,8 @@ Now launch the Project by launching the *FortniteGame.uproject*
 
 Still a lot of classes missing or unfinished but I cba to do or finish all of them, so I just uploaded the ones I needed to fix. Hope this helps other modders modding these versions <3
 
+**If you are using source code 12.41 (UE 4.25.0) this UProj will not work and I suggest you use the 12.41 UProj that supports 4.25.0. This UProj works specifically with the EGL 4.24.3.
+
 ---
 ## Credit
 
