@@ -20,12 +20,13 @@ Now launch the Project by launching the *FortniteGame.uproject*
 ---
 ## Additions
 
-- Added Physics Importer with [JAA](https://github.com/JsonAsAsset/JsonAsAsset) with 4.22 fixes from [DanIIII64](https://github.com/DanIIII64/Fixed-JsonAsAsset)
+- Added Physics Importer with [JAA](https://github.com/JsonAsAsset/JsonAsAsset) with 4.23 fixes from [DanIIII64](https://github.com/DanIIII64/Fixed-JsonAsAsset)
 - Added missing GameplayAbility Montage Info settings
 - Added missing AnimNotifies required for reconstructing pickaxe animations
 - Added missing AnimSet data asset class as well as the setting for it in FortWeapon bluprint
 - Added a few referenced materials such as the hair shader and glass with diffuse
 - Added level fixes (credits to tezzy)
+- Added Base Head
 
 #### Notes
 
