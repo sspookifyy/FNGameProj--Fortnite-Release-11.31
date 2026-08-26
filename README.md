@@ -37,6 +37,8 @@ Still a lot of classes missing or unfinished but I cba to do or finish all of th
 ---
 ## Credit
 
+- [Zylox](https://github.com/zyloxmods) - Original UProj
+- Sizzy - Original UProj
 - [FuckRio](https://github.com/vexxwyd/FNGameProj4.24-FuckRio) - Original UProj
 - [Clixxzydev](https://github.com/Clixxzydev/FN-GameProj-11.31) - Additions
 - [sspookifyy](https://github.com/sspookifyy) - Code fixes and additions
